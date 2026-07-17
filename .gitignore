@@ -1,0 +1,16 @@
+# Dependencies and Firebase local files
+node_modules/
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+
+# Desktop installers and binaries
+*.exe
+*.msi
+public/downloads/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
